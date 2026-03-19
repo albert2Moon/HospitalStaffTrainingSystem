@@ -1,0 +1,178 @@
+﻿<Page
+    x:Class="HospitalStaffTrainingSystem.DoctorPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:HospitalStaffTrainingSystem"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="#e8e8e8">
+
+    <Grid>
+
+        <AppBar x:Name="AdminAppBar"
+        Background="#022154"
+        IsEnabled="True" 
+        >
+
+            <StackPanel Orientation="Horizontal">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <TextBlock Text="Doctor Dashboard"
+                               Foreground="White"
+                               HorizontalAlignment="Left"
+                               VerticalAlignment="Center"
+                               Margin="20, 0, 0, 0"/>
+                </StackPanel>
+            </StackPanel>
+        </AppBar>
+
+        <Pivot Margin="20, 20, 20, 20">
+            <PivotItem Header="Patients">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Assigned Patients"
+                               FontSize="22"
+                               FontWeight="Bold"
+                               Margin="0,0,0,10"/>
+                    <StackPanel Orientation="Vertical"
+                                Margin="0,0,0,20">
+                        <Button Content="View Record"
+                                />
+                    </StackPanel>
+                </StackPanel>
+            </PivotItem>
+            
+            <PivotItem Header="Diagnosis">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Enter Diagnosis"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Margin="0,0,0,20"/>
+
+                    <TextBlock Text="Patient Name"
+                               FontSize="16"
+                               FontWeight="Normal"
+                               Margin="0,0,0,10"/>
+                    
+                    <TextBox x:Name="PatientNameTextBox"          
+                             Margin="0,0,0,20"
+                             PlaceholderText=""/>
+
+                    <TextBlock Text="Diagnosis Details"
+                               FontSize="16"
+                               FontWeight="Normal"
+                               Margin="0,0,0,10"/>
+
+                    <TextBox x:Name="DiagnosisTextBox" 
+                             Height="120"
+                             Margin="0,0,0,20"
+                             PlaceholderText=""/>
+
+                    <Button Content="Submit Diagnosis"
+                            x:Name="SubmitDiagnosisButton"
+                            Width="300"
+                            CornerRadius="5"
+                            Background="#1f542c"
+                            Foreground="White"
+                            HorizontalAlignment="Left" Click="SubmitDiagnosisButton_Click" />
+                    
+                    <TextBlock Text=""
+                               x:Name="SuccessBlock"
+                               FontSize="16"
+                               FontWeight="Normal"
+                               Foreground="Green"
+                               Margin="0,20,0,10"/>
+
+                </StackPanel>
+            </PivotItem>
+            
+            <PivotItem Header="Appointments">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Today's Appointments"
+                               FontSize="18"
+                               FontWeight="Bold"
+                               Margin="0,0,0,20"/>
+
+                    <StackPanel Orientation="Vertical" 
+                                Margin="0,0,0,20"
+                                Padding="20"
+                                CornerRadius="10"
+                                Background="White">
+                        
+                        <TextBlock Text="10:00 AM - KATABALWA ALVIN EDWARD" 
+                                   FontSize="18" 
+                                   FontWeight="SemiBold"
+                                   Margin="0,0,20,10"/>
+                        
+                        <TextBlock Text="General Checkup" 
+                                   FontSize="16"/>
+                        
+                    </StackPanel>
+                    <StackPanel Orientation="Vertical" 
+                                Margin="0,0,0,20"
+                                Padding="20"
+                                CornerRadius="10"
+                                Background="White">
+
+                        <TextBlock Text="12:00 PM - KENYI EVANS KENYI" 
+                                   FontSize="18" 
+                                   FontWeight="SemiBold"
+                                   Margin="0,0,20,10"/>
+
+                        <TextBlock Text="Follow-up Consultation" 
+                                   FontSize="16"/>
+
+                    </StackPanel>
+
+
+                </StackPanel>
+            </PivotItem>
+            
+            <PivotItem Header="Profile">
+                <StackPanel Margin="10">
+                    <TextBlock Text="Doctor Profile"
+                               FontSize="24"
+                               FontWeight="Bold"
+                               Margin="0,0,0,20"/>
+                    <Image Source="/Assets/HospitalLogo.jpg"
+                           Height="150"
+                           Width="150"
+                           Margin="0,0,0,20"
+                           HorizontalAlignment="Left"/>
+
+                    <StackPanel Orientation="Horizontal">
+                        <TextBlock Text="Name:"
+                                   FontSize="16"/>
+
+                        <TextBlock Text="Dr. DORIAN CLEMENT KALISA MUGARURA"
+                                   FontWeight="SemiBold"
+                                   FontSize="16"
+                                   Margin="10,0,0,0"/>
+
+                    </StackPanel>
+
+                    <StackPanel Orientation="Horizontal" Margin="0,10,0,0">
+                        <TextBlock Text="Speciality:"
+                                   FontSize="16"/>
+
+                        <TextBlock Text="General Medicine"
+                                   FontWeight="SemiBold"
+                                   FontSize="16"
+                                   Margin="10,0,0,0"/>
+
+                    </StackPanel>
+
+                    <Button Content="Logout"
+                            x:Name="LogoutButton"
+                            Background="#f2444a"
+                            Foreground="White"
+                            MinWidth="200"
+                            CornerRadius="5"
+                            Margin="0,30,0,0" Click="LogoutButton_Click"/>
+
+                </StackPanel>
+            </PivotItem>
+            
+        </Pivot>
+
+    </Grid>
+</Page>

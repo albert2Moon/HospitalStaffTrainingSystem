@@ -1,0 +1,241 @@
+﻿<Page
+    x:Class="HospitalStaffTrainingSystem.AdministratorPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:HospitalStaffTrainingSystem"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid>
+
+        <AppBar x:Name="AdminAppBar"
+                Background="#022154"
+                IsEnabled="True" 
+                >
+
+            <StackPanel Orientation="Horizontal">
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <Button Content="Back"
+                        Background="Transparent"
+                        Foreground="White"
+                        />
+
+                    <TextBlock Text="Admin Dashboard"
+                           Foreground="White"
+                           HorizontalAlignment="Left"
+                           VerticalAlignment="Center"
+                           Margin="20, 0, 0, 0"/>
+                </StackPanel>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right"
+                            Margin="1000,0,0,0">
+
+                    <Border BorderBrush="White"
+                        BorderThickness="2"
+                        CornerRadius="999"
+                        Width="40"
+                        Height="40"
+                        Padding="0"
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Right"
+                        >
+                        <Image Source="Assets/ProfileImage.jpg"
+                       Height="40"
+                       Width="40"
+                       Margin="0,0,0,0"
+                       />
+                    </Border>
+
+                </StackPanel>
+            </StackPanel>
+        </AppBar>
+
+        <Hub
+            x:Name="AdminHub"
+            Margin="20,60"
+            >
+            <HubSection Header="Staff Management">
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/StaffImage1.jpg"
+                                   Stretch="UniformToFill"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+                            <TextBlock Text="Add Staff"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="Register new hospital staff"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,40"/>
+
+                            <Button Content="Open"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Margin="0,0,0,10" 
+                                    Click="Button_Click"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/StaffImage2.jpg"
+                                   Stretch="UniformToFill"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+                            <TextBlock Text="View Staff"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+                            <TextBlock Text="Manage Staff records"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,40"/>
+
+                            <Button Content="Open"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Margin="0,0,0,10" 
+                                    Click="Button_Click_1"/>
+                        </StackPanel>
+                    </StackPanel>
+                </DataTemplate>
+            </HubSection>
+
+            <HubSection Header="Training Management">
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/TrainingImage1.jpg"
+                                   Stretch="UniformToFill"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Create Training"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Design new training modules"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,20"/>
+
+                            <Button Content="Open"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Margin="0,0,0,10" 
+                                    Click="Button_Click_2"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/TrainingImage2.jpg"
+                                   Stretch="UniformToFill"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Assign Training"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Assign modules to staff"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,40"/>
+
+                            <Button Content="Open"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Margin="0,0,0,10" Click="Button_Click_3"/>
+
+                        </StackPanel>
+
+                    </StackPanel>
+                </DataTemplate>
+            </HubSection>
+
+            <HubSection Header="Reports and Analytics">
+                <DataTemplate>
+                    <StackPanel Orientation="Horizontal">
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/ReportsImage.jpg"
+                                   Stretch="UniformToFill"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+
+                            <TextBlock Text="View Reports"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Design new training modules"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,20"/>
+
+                            <Button Content="Open"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Background="#2054a8"
+                                    Foreground="White"
+                                    Margin="0,0,0,10" 
+                                    Click="Button_Click_4"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Vertical" Margin="0,0,20,0">
+                            <Image Source="Assets/LogoutIcon.jpg"
+                                   HorizontalAlignment="Left"
+                                   Height="100"
+                                   Width="200"
+                                   Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Logout"
+                                       FontSize="24"
+                                       FontWeight="Bold"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,10"/>
+
+                            <TextBlock Text="Exit the system securely"
+                                       FontSize="16"
+                                       TextWrapping="Wrap"
+                                       Width="200"
+                                       Margin="0,0,0,40"/>
+
+                            <Button Content="Logout"
+                                    CornerRadius="5"
+                                    MinWidth="100"
+                                    Background="#f2444a"
+                                    Foreground="White"
+                                    Margin="0,0,0,10" Click="Button_Click_5"/>
+
+                        </StackPanel>
+
+                    </StackPanel>
+                </DataTemplate>
+            </HubSection>
+
+        </Hub>
+    </Grid>
+</Page>
